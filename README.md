@@ -27,7 +27,6 @@ Extracts task candidates from Turkish documents and meeting transcripts, ranks a
 | [Image Processing Lab](https://github.com/murathandede/YZM411_Odev1_230212055) | Controlled OpenCV experiments on color segmentation, changing illumination, gamma correction and downsampling. Includes experiment inputs, outputs and a report. |
 | [Historical Speech Preprocessing](https://github.com/Anonymbordo/ataturk_datavs) | Repeatable WAV segmentation and preprocessing with plots and CSV summaries. |
 | [HR Lite](https://github.com/Anonymbordo/Hr-lite) | Layered .NET 9 backend with role-based access, structured logging and LLM-generated insights over aggregate reports. |
-| [Panoramic Camera Recorder](https://github.com/Anonymbordo/camera-recorder) | RTSP camera ingest, FFmpeg recording and Google Drive upload. |
 
 ## Current experiments
 
