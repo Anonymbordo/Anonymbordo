@@ -6,7 +6,7 @@ Ankara, Türkiye · OSTİM Technical University · [LinkedIn](https://www.linked
 
 I build ML systems where the data, evaluation and application workflow can be inspected together. I'm looking for a full-time compulsory internship in Ankara or Istanbul from **February to June 2027**.
 
-## Start with one project
+## Featured work
 
 ### [On-prem Task Assignment Assistant](https://github.com/Anonymbordo/kurumsal_rag)
 
@@ -31,6 +31,17 @@ Developed a match-video analysis pipeline with a four-person team. My work focus
 | Analysis and review | Exports annotated match video and JSON summaries for estimated possession, passes, goals, and distance. |
 
 The statistics use heuristics. The project is a technical prototype, and no tracking or match-event accuracy benchmark is published here.
+
+## LLM Truthfulness and Hallucination Probing
+
+Exploratory study of **Qwen2.5-7B-Instruct** on Turkish factual questions. I traced token entropy, the gap between the two highest-scoring tokens, and the rank of a candidate correct token at the step where generation diverged from the reference answer. I also compared these signals with logistic-regression probes on hidden states.
+
+| Experiment | Recorded result |
+| --- | --- |
+| Token-level threshold rule | Flagged 6 of 10 labeled incorrect answers in the exploratory set. |
+| Regularized hidden-state probe with PCA | Mean accuracy of 15% in five-fold cross-validation on 20 labeled examples. |
+
+These runs use a small exploratory set. The threshold result needs independent validation, and token rank alone cannot establish intent.
 
 ## More code to inspect
 
