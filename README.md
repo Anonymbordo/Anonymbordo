@@ -19,6 +19,8 @@ I build applied AI systems, from preparing and labeling data to evaluating model
 | [**Panoramic Camera Recorder**](https://github.com/Anonymbordo/camera-recorder) | Next.js application that streams RTSP camera feeds over HLS, records video with FFmpeg and uploads recordings to Google Drive. |
 | [**HR Lite**](https://github.com/Anonymbordo/Hr-lite) | Layered .NET 9 HR API with role-based access, structured logging and LLM-generated insights from aggregate HR reports. |
 
+| [**PARHAD Web Platform**](https://github.com/Anonymbordo/parhad) | Association website built with React and TypeScript. See the [live site](https://trparhad.org/) or run the frontend locally. |
+
 ## Computer vision in practice
 
 - **Mavinci · MLOps and Computer Vision Intern** — Compared YOLOv5 and YOLOv8 for real-time damage detection, set up reproducible training with Docker and deployed CVAT for annotation.
