@@ -20,6 +20,18 @@ Extracts task candidates from Turkish documents and meeting transcripts, ranks a
 
 [Engineering review](https://github.com/Anonymbordo/kurumsal_rag/blob/main/docs/ENGINEERING_REVIEW.md) · [Synthetic demo input](https://github.com/Anonymbordo/kurumsal_rag/blob/main/samples/demo/canli_demo_notu.txt) · [Evaluation code](https://github.com/Anonymbordo/kurumsal_rag/blob/main/backend/scripts/evaluate.py)
 
+## Football Video Analytics
+
+Developed a match-video analysis pipeline with a four-person team. My work focused on player detection, multi-object tracking, and keeping player identities consistent through occlusions.
+
+| Component | What the prototype does |
+| --- | --- |
+| Detection | Uses YOLOv8 to detect players and the ball in match footage. |
+| Tracking and re-identification | Compares ByteTrack and StrongSORT. Uses appearance and position cues to maintain a global player ID across track changes. |
+| Analysis and review | Exports annotated match video and JSON summaries for estimated possession, passes, goals, and distance. |
+
+The statistics use heuristics. The project is a technical prototype, and no tracking or match-event accuracy benchmark is published here.
+
 ## More code to inspect
 
 | Project | Engineering focus |
@@ -31,5 +43,4 @@ Extracts task candidates from Turkish documents and meeting transcripts, ranks a
 ## Current experiments
 
 - **Ozera:** Few-shot object detection and YOLO-format auto-labeling with visual features and a prototype memory.
-- **Football video analytics:** Player detection, multi-object tracking and re-identification. This work builds on experience benchmarking YOLO models and setting up Docker-based training and CVAT annotation at Mavinci.
 - **Turkish language modeling:** A notebook study comparing Transformer, Gated DeltaNet and Looped Transformer under a Turkish text and tokenizer setup.
