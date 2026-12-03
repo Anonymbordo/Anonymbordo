@@ -1,30 +1,30 @@
 <h1 align="center">Murathan Dede</h1>
-<p align="center"><strong>AI Engineering Student · Computer Vision · MLOps · Applied LLMs</strong></p>
+<p align="center"><strong>AI Engineering Student · Computer Vision · Applied ML</strong></p>
 <p align="center">Ankara, Türkiye · OSTİM Technical University · <a href="https://www.linkedin.com/in/murathan-dede-083515289/">LinkedIn</a></p>
 
-I build applied AI systems, from data preparation and model evaluation to deployment. I'm in my final year of Artificial Intelligence Engineering and looking for a **full-time compulsory internship in Ankara or Istanbul from February to June 2027**.
+I build and evaluate applied AI systems, from dataset preparation and model experiments to deployment. I'm a final-year AI Engineering student looking for a **full-time compulsory internship in Ankara or Istanbul from February to June 2027**.
 
-## Computer vision and data
+## Experiments and research
 
-| Project | What to explore |
+| Focus | What I worked on |
 | :--- | :--- |
-| [**Image Processing Lab**](https://github.com/murathandede/YZM411_Odev1_230212055) | OpenCV experiments on RGB/HSV segmentation under changing light, gamma correction and downsampling. Includes masks, plots and a reproducible report. |
-| [**AeroObserve-Sim**](https://github.com/murathandede/AeroObserve-Sim) | Browser prototype for inspecting synthetic sensor recordings, browsing frames and reviewing recording metadata and data-quality observations. |
-| [**Panoramic Camera Recorder**](https://github.com/Anonymbordo/camera-recorder) | Next.js application that streams RTSP camera feeds over HLS, records video with FFmpeg and uploads recordings to Google Drive. |
-| [**Historical Speech Preprocessing**](https://github.com/Anonymbordo/ataturk_datavs) | Python pipeline that segments historical speech recordings and exports processed audio, plots and CSV summaries. |
+| Few-shot vision and auto-labeling | **Ozera** explores visual features, prototype memory and example selection for few-shot detection and YOLO-format annotation. A separate Turkish intent classifier routes user requests to the relevant workflow. |
+| Synthetic image detection | Built a **CIFAKE baseline** and a follow-up multistream experiment using RGB, noise maps and wavelet features. |
+| Sports video analytics | Tested YOLO-based player detection, multi-object tracking, re-identification and team assignment on football footage. |
+| Turkish language models | Built a comparison of **Transformer, Gated DeltaNet and Looped Transformer** on Turkish Wikipedia with a Turkish BPE tokenizer. Explored token-level uncertainty in a separate notebook. |
+| Biomedical signal and image research | Worked on dataset audits, feature extraction and evaluation for EIT, ECG and retinal OCT experiments. |
 
-At **Mavinci**, I compared YOLOv5 and YOLOv8 for real-time damage detection and set up Docker-based training and CVAT annotation. In a **football video analytics** project, I led four people working on player tracking and re-identification. I'm currently developing **Ozera**, a few-shot object detection and annotation workflow that exports YOLO-format datasets.
+## Explore the code
 
-## Applied AI and software
-
-| Project | What to explore |
+| Project | What’s inside |
 | :--- | :--- |
-| [**On-prem Task Assignment Assistant**](https://github.com/Anonymbordo/kurumsal_rag) | Extracts tasks from documents and Turkish meeting transcripts, suggests assignees and routes proposals through human approval. Runs locally on CPU. |
-| [**HR Lite**](https://github.com/Anonymbordo/Hr-lite) | Layered .NET 9 HR API with role-based access, structured logging and LLM-generated insights from aggregate reports. |
-| [**PARHAD Web Platform**](https://github.com/Anonymbordo/parhad) | Association website built with React and TypeScript. See the [live site](https://trparhad.org/) or run the frontend locally. |
+| [**Image Processing Lab**](https://github.com/murathandede/YZM411_Odev1_230212055) | OpenCV experiments on RGB/HSV segmentation, changing illumination, gamma correction and downsampling. Includes outputs and a report. |
+| [**On-prem Task Assignment Assistant**](https://github.com/Anonymbordo/kurumsal_rag) | Extracts tasks from documents and Turkish meeting transcripts, suggests assignees and routes proposals for human approval. Runs locally on CPU. |
+| [**Historical Speech Preprocessing**](https://github.com/Anonymbordo/ataturk_datavs) | Python pipeline for segmenting historical audio and exporting processed recordings, plots and CSV summaries. |
+| [**AeroObserve-Sim**](https://github.com/murathandede/AeroObserve-Sim) | Browser prototype for reviewing synthetic sensor recordings, frames, metadata and data quality. |
+| [**Panoramic Camera Recorder**](https://github.com/Anonymbordo/camera-recorder) | Next.js application for recording RTSP camera feeds with FFmpeg. |
+| [**HR Lite**](https://github.com/Anonymbordo/Hr-lite) · [**PARHAD**](https://github.com/Anonymbordo/parhad) | A layered .NET 9 HR API with aggregate LLM insights, and a React/TypeScript association website. |
 
-## Toolkit
+At **Mavinci**, I compared YOLOv5 and YOLOv8 for real-time damage detection, set up reproducible training with Docker and deployed CVAT for annotation.
 
-**Vision and ML** · Python, PyTorch, OpenCV, YOLO, CVAT  
-**Applied LLMs** · RAG, Ollama, model API integration  
-**Engineering** · Docker, Linux, Git, FastAPI, .NET, Next.js
+**Toolkit** · Python, PyTorch, OpenCV, YOLO, CVAT, Docker, Linux, Git, FastAPI, Ollama, .NET and Next.js
