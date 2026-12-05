@@ -15,7 +15,7 @@ I build and evaluate AI models, from decision processes and neural networks to v
 ## Research map
 
 <div align="center">
-  <img src="assets/research-areas-uav.svg" width="960" alt="AI research areas and an illustrated flight deck. Three Bayraktar-inspired aircraft arrive at spots labeled Task Assignment, Football Analytics and LLM Truthfulness.">
+  <img src="assets/ai-project-flight-deck.svg" width="960" alt="AI research areas and an illustrated flight deck. Three Bayraktar-inspired aircraft arrive at spots labeled Task Assignment, Football Analytics and LLM Truthfulness.">
 </div>
 
 | Area | Work and experiments |
