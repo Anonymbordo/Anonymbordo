@@ -10,12 +10,12 @@ I build and evaluate AI models, from decision processes and neural networks to v
 
 **Compulsory internship:** February–June 2027 · Full-time · Ankara or Istanbul · [LinkedIn](https://www.linkedin.com/in/murathan-dede-083515289/)
 
-[Research map](#research-map) · [Selected projects](#selected-projects) · [Agentic AI research](#agentic-ai-research)
+[Research map](#research-map) · [Current Works](#current-works) · [Selected projects](#selected-projects) · [Agentic AI research](#agentic-ai-research)
 
 ## Research map
 
 <div align="center">
-  <img src="assets/ai-project-flight-deck.svg" width="960" alt="AI research areas and an illustrated flight deck. Three Bayraktar-inspired aircraft arrive at spots labeled Task Assignment, Football Analytics and LLM Truthfulness.">
+  <img src="assets/research-areas-uav.svg" width="960" alt="AI research areas above an illustrated grid with a quadcopter and a fixed-wing UAV flying separate routes.">
 </div>
 
 | Area | Work and experiments |
@@ -30,6 +30,12 @@ I build and evaluate AI models, from decision processes and neural networks to v
 | **Generative AI** | **Planned** · Reproduce a small image diffusion model and measure how the sampling schedule affects output quality and runtime. |
 | **Reinforcement learning** | **Planned** · Compare Q-learning and SARSA with the reference policy computed in the MDP experiment. |
 | **Agentic AI** | [On-prem Task Assignment Assistant](https://github.com/Anonymbordo/kurumsal_rag) · [Research tracks](#agentic-ai-research). |
+
+## Current Works
+
+**Graduation project in development:** An on-prem adaptive multi-agent system for image preprocessing and human-in-the-loop labeling. The two agents exchange feedback on preprocessing choices and labeling quality.
+
+**Ozera prototype:** Few-shot object detection and YOLO-format auto-labeling using visual features and a prototype memory.
 
 ## Selected projects
 
@@ -86,7 +92,3 @@ I plan to use papers from Microsoft Research and other labs to choose claims I c
 | **Long-horizon planning** | Measure task completion and recovery after an intermediate step fails. |
 | **Reliability & self-improvement** | Evaluate which errors disappear or recur after feedback on a fixed set of held-out tasks. |
 | **Multi-agent coordination** | Compare one agent with a two-agent workflow under the same inference budget. |
-
-**Graduation project in development:** An on-prem adaptive multi-agent system for image preprocessing and human-in-the-loop labeling. The two agents exchange feedback on preprocessing choices and labeling quality.
-
-**Ozera prototype:** Few-shot object detection and YOLO-format auto-labeling using visual features and a prototype memory.
