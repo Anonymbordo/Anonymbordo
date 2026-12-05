@@ -15,7 +15,7 @@ I build and evaluate AI models, from decision processes and neural networks to v
 ## Research map
 
 <div align="center">
-  <img src="assets/research-areas-uav.svg" width="960" alt="AI research areas covering mathematics, ML, neural networks, deep learning, vision, medical imaging, NLP, LLMs, generative AI, reinforcement learning and agentic AI. Below them, a quadcopter and a fixed-wing UAV fly over an illustrated grid.">
+  <img src="assets/research-areas-uav.svg" width="960" alt="AI research areas and an illustrated flight deck. Three Bayraktar-inspired aircraft arrive at spots labeled Task Assignment, Football Analytics and LLM Truthfulness.">
 </div>
 
 | Area | Work and experiments |
