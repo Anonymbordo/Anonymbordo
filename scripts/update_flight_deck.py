@@ -50,4 +50,4 @@ def update_deck(path, name):
 if __name__ == "__main__":
     name = get_latest_project(os.environ["GITHUB_REPOSITORY_OWNER"], os.getenv("GH_TOKEN"))
     if name:
-        update_deck(Path("assets/current-works-flight-deck.svg"), name)
+        update_deck(Path("assets/current-works-landing.svg"), name)
