@@ -1,12 +1,33 @@
+<div align="center">
+  <img src="assets/ai-engineering-banner.svg" width="960" alt="Murathan Dede — AI Engineering. Mint and violet signals travel through a connected network.">
+</div>
+
 # Murathan Dede
 
-**Final-year AI Engineering student · Applied ML, computer vision and local AI systems**
+**Final-year AI Engineering student at OSTİM Technical University** · Ankara, Türkiye
 
-Ankara, Türkiye · OSTİM Technical University · [LinkedIn](https://www.linkedin.com/in/murathan-dede-083515289/)
+I build and evaluate AI models, from decision processes and neural networks to vision, language and agent systems.
 
-I build ML systems where the data, evaluation and application workflow can be inspected together. I'm looking for a full-time compulsory internship in Ankara or Istanbul from **February to June 2027**.
+**Compulsory internship:** February–June 2027 · Full-time · Ankara or Istanbul · [LinkedIn](https://www.linkedin.com/in/murathan-dede-083515289/)
 
-## Featured work
+[Research map](#research-map) · [Selected projects](#selected-projects) · [Agentic AI research](#agentic-ai-research)
+
+## Research map
+
+| Area | Work and experiments |
+| --- | --- |
+| **Mathematics & optimization** | **Planned** · Markov decision processes with value iteration, policy iteration and policy visualization. |
+| **Machine learning** | **Planned** · Compare classical models on fixed splits and report calibration and error patterns. |
+| **Neural networks & deep learning** | **Planned** · Implement backpropagation in NumPy, check gradients against PyTorch and measure the effect of initialization. |
+| **Natural language processing** | **In progress** · Turkish language modeling with Transformer, Gated DeltaNet and Looped Transformer under a shared text and tokenizer setup. |
+| **Computer vision** | [Image Processing Lab](https://github.com/murathandede/YZM411_Odev1_230212055) · [Football video analytics](#football-video-analytics). |
+| **Medical imaging** | **Planned** · Segmentation on an open dataset with patient-level splits and case-level error analysis. |
+| **Large language models** | [LLM truthfulness and hallucination probing](#llm-truthfulness-and-hallucination-probing) · Turkish factual questions and token-level signals. |
+| **Generative AI** | **Planned** · Reproduce a small image diffusion model and measure how the sampling schedule affects output quality and runtime. |
+| **Reinforcement learning** | **Planned** · Compare Q-learning and SARSA with the reference policy computed in the MDP experiment. |
+| **Agentic AI** | [On-prem Task Assignment Assistant](https://github.com/Anonymbordo/kurumsal_rag) · [Research tracks](#agentic-ai-research). |
+
+## Selected projects
 
 ### [On-prem Task Assignment Assistant](https://github.com/Anonymbordo/kurumsal_rag)
 
@@ -20,7 +41,7 @@ Extracts task candidates from Turkish documents and meeting transcripts, ranks a
 
 [Engineering review](https://github.com/Anonymbordo/kurumsal_rag/blob/main/docs/ENGINEERING_REVIEW.md) · [Synthetic demo input](https://github.com/Anonymbordo/kurumsal_rag/blob/main/samples/demo/canli_demo_notu.txt) · [Evaluation code](https://github.com/Anonymbordo/kurumsal_rag/blob/main/backend/scripts/evaluate.py)
 
-## Football Video Analytics
+### Football video analytics
 
 Developed a match-video analysis pipeline with a four-person team. My work focused on player detection, multi-object tracking, and keeping player identities consistent through occlusions.
 
@@ -32,7 +53,7 @@ Developed a match-video analysis pipeline with a four-person team. My work focus
 
 The statistics use heuristics. The project is a technical prototype, and no tracking or match-event accuracy benchmark is published here.
 
-## LLM Truthfulness and Hallucination Probing
+### LLM truthfulness and hallucination probing
 
 Exploratory study of **Qwen2.5-7B-Instruct** on Turkish factual questions. I traced token entropy, the gap between the two highest-scoring tokens, and the rank of a candidate correct token at the step where generation diverged from the reference answer. I also compared these signals with logistic-regression probes on hidden states.
 
@@ -43,7 +64,7 @@ Exploratory study of **Qwen2.5-7B-Instruct** on Turkish factual questions. I tra
 
 These runs use a small exploratory set. The threshold result needs independent validation, and token rank alone cannot establish intent.
 
-## More code to inspect
+### More code to inspect
 
 | Project | Engineering focus |
 | --- | --- |
@@ -51,7 +72,17 @@ These runs use a small exploratory set. The threshold result needs independent v
 | [Historical Speech Preprocessing](https://github.com/Anonymbordo/ataturk_datavs) | Repeatable WAV segmentation and preprocessing with plots and CSV summaries. |
 | [HR Lite](https://github.com/Anonymbordo/Hr-lite) | Layered .NET 9 backend with role-based access, structured logging and LLM-generated insights over aggregate reports. |
 
-## Current experiments
+## Agentic AI research
 
-- **Ozera:** Few-shot object detection and YOLO-format auto-labeling with visual features and a prototype memory.
-- **Turkish language modeling:** A notebook study comparing Transformer, Gated DeltaNet and Looped Transformer under a Turkish text and tokenizer setup.
+I plan to use papers from Microsoft Research and other labs to choose claims I can reproduce and measure in small experiments.
+
+| Research track | Planned experiment |
+| --- | --- |
+| **Memory & skills** | Test whether retrieving earlier solutions improves success on held-out tasks with the same token budget. |
+| **Long-horizon planning** | Measure task completion and recovery after an intermediate step fails. |
+| **Reliability & self-improvement** | Evaluate which errors disappear or recur after feedback on a fixed set of held-out tasks. |
+| **Multi-agent coordination** | Compare one agent with a two-agent workflow under the same inference budget. |
+
+**Graduation project in development:** An on-prem adaptive multi-agent system for image preprocessing and human-in-the-loop labeling. The two agents exchange feedback on preprocessing choices and labeling quality.
+
+**Ozera prototype:** Few-shot object detection and YOLO-format auto-labeling using visual features and a prototype memory.
