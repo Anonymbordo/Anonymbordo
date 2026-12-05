@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="title description">
+  <title id="title">Murathan Dede | AI Engineering</title>
+  <desc id="description">A navy banner with mint and violet signals moving through a network of connected nodes.</desc>
+  <defs>
+    <linearGradient id="background" x2="100%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0a1021"/>
+      <stop offset="1" stop-color="#152446"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 H 0 V 30" fill="none" stroke="#849cdb" stroke-opacity=".12"/>
+    </pattern>
+  </defs>
+  <style>
+    .signal { stroke-dasharray: 24 976; animation: travel 11s linear infinite; }
+    .secondary { animation-delay: -5s; animation-duration: 14s; }
+    @keyframes travel {
+      from { stroke-dashoffset: 24; }
+      to { stroke-dashoffset: -976; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .signal { animation: none; stroke-dashoffset: -290; }
+    }
+  </style>
+  <rect x="1" y="1" width="958" height="278" rx="24" fill="url(#background)" stroke="#304169"/>
+  <rect x="1" y="1" width="958" height="278" rx="24" fill="url(#grid)"/>
+  <rect x="49" y="66" width="38" height="4" rx="2" fill="#72f4cf"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="48" y="142" fill="#f3f6ff" font-size="64" font-weight="750" letter-spacing="-2">Murathan Dede</text>
+    <text x="51" y="184" fill="#bfcdf0" font-size="25" font-weight="500">AI Engineering</text>
+    <text x="51" y="227" fill="#72f4cf" font-size="16" letter-spacing="2">MODELS / EXPERIMENTS / SYSTEMS</text>
+  </g>
+  <g fill="none" stroke="#52668e" stroke-width="1.5">
+    <path d="M560 140 H619 L675 84 H745 L799 44 H903"/>
+    <path d="M560 140 H619 L675 196 H745 L799 236 H903"/>
+    <path d="M675 84 L745 196 M675 196 L745 84"/>
+    <path d="M745 84 L799 140 H903 M745 196 L799 140"/>
+  </g>
+  <g fill="none" stroke-width="4" stroke-linecap="round">
+    <path class="signal" pathLength="1000" d="M560 140 H619 L675 84 H745 L799 44 H903" stroke="#72f4cf"/>
+    <path class="signal secondary" pathLength="1000" d="M560 140 H619 L675 196 H745 L799 236 H903" stroke="#baa5ff"/>
+    <path class="signal secondary" pathLength="1000" d="M675 196 L745 84 L799 140 H903" stroke="#72f4cf"/>
+  </g>
+  <g fill="#101a32" stroke="#9cafe0" stroke-width="2">
+    <circle cx="619" cy="140" r="6"/>
+    <circle cx="675" cy="84" r="6"/>
+    <circle cx="675" cy="196" r="6"/>
+    <circle cx="745" cy="84" r="6"/>
+    <circle cx="745" cy="196" r="6"/>
+    <circle cx="799" cy="140" r="6"/>
+  </g>
+  <circle cx="903" cy="44" r="5" fill="#72f4cf"/>
+  <circle cx="903" cy="140" r="5" fill="#9cafe0"/>
+  <circle cx="903" cy="236" r="5" fill="#baa5ff"/>
+</svg>
