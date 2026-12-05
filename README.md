@@ -37,6 +37,8 @@ I build and evaluate AI models, from decision processes and neural networks to v
 
 **Ozera prototype:** Few-shot object detection and YOLO-format auto-labeling using visual features and a prototype memory.
 
+**Flight deck visual reference** · [View MİLGEM DEV TC Aircraft Carrier – Kızılelma UCAV in 3D](https://sketchfab.com/3d-models/milgem-dev-tc-aircraft-carrier-kzlelma-ucav-4d145e8c42604a32ba1f3fbdadeeaa6e) · Sketchfab model by [skulloger](https://sketchfab.com/skulloger)
+
 ## Selected projects
 
 ### [On-prem Task Assignment Assistant](https://github.com/Anonymbordo/kurumsal_rag)
