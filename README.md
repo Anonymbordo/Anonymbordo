@@ -34,7 +34,7 @@ I build and evaluate AI models, from decision processes and neural networks to v
 ## Current Works
 
 <div align="center">
-  <a href="assets/flight-deck-credits.md" title="Flight deck model credits"><img src="assets/current-works-landing.svg" width="960" alt="Animated TCG Anadolu flight deck. A Kızılelma lands and the name of the newest public project appears."></a>
+  <a href="assets/flight-deck-credits.md" title="Flight deck model credits"><img src="assets/current-works-project.svg" width="960" alt="Animated TCG Anadolu flight deck. A Kızılelma lands and the name of the newest public project appears."></a>
 </div>
 
 **Graduation project in development:** An on-prem adaptive multi-agent system for image preprocessing and human-in-the-loop labeling. The two agents exchange feedback on preprocessing choices and labeling quality.
