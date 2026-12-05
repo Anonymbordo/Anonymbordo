@@ -33,11 +33,15 @@ I build and evaluate AI models, from decision processes and neural networks to v
 
 ## Current Works
 
+<div align="center">
+  <img src="assets/current-works-flight-deck.svg" width="960" alt="Animated TCG Anadolu flight deck. A Kızılelma lands and the name of the newest public project appears.">
+</div>
+
+3D model credits · [TCG Anadolu](https://sketchfab.com/3d-models/tcg-anadolu-90c0f1a1e2ae42e89d96d8ed84862ac5) by ammar_ssr ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · [Bayraktar MIUS](https://sketchfab.com/3d-models/bayraktar-mius-f0014e3b052246d6a62be653c45b81bf) by Cem Gürbüz ([CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)). Both models were rendered, recomposed and animated for this personal portfolio.
+
 **Graduation project in development:** An on-prem adaptive multi-agent system for image preprocessing and human-in-the-loop labeling. The two agents exchange feedback on preprocessing choices and labeling quality.
 
 **Ozera prototype:** Few-shot object detection and YOLO-format auto-labeling using visual features and a prototype memory.
-
-**Flight deck visual reference** · [View MİLGEM DEV TC Aircraft Carrier – Kızılelma UCAV in 3D](https://sketchfab.com/3d-models/milgem-dev-tc-aircraft-carrier-kzlelma-ucav-4d145e8c42604a32ba1f3fbdadeeaa6e) · Sketchfab model by [skulloger](https://sketchfab.com/skulloger)
 
 ## Selected projects
 
