@@ -3,9 +3,22 @@ import json
 import os
 from pathlib import Path
 import re
+from urllib.error import HTTPError
 from urllib.parse import quote
 from urllib.request import Request, urlopen
 from xml.sax.saxutils import escape
+
+
+def has_commits(owner, repository, headers):
+    path = f"{quote(owner, safe='')}/{quote(repository, safe='')}"
+    url = f"https://api.github.com/repos/{path}/commits?per_page=1"
+    try:
+        with urlopen(Request(url, headers=headers), timeout=20) as response:
+            return bool(json.load(response))
+    except HTTPError as error:
+        if error.code in (404, 409):
+            return False
+        raise
 
 
 def get_latest_project(owner, token):
@@ -23,9 +36,9 @@ def get_latest_project(owner, token):
             if (
                 repo["name"].casefold() != owner.casefold()
                 and repo["visibility"] == "public"
-                and repo["size"] > 0
                 and not repo["archived"]
                 and not repo["fork"]
+                and (repo["size"] > 0 or has_commits(owner, repo["name"], headers))
             ):
                 return repo["name"]
         if len(repos) < 100:
