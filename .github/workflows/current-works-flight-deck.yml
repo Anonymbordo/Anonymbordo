@@ -1,0 +1,37 @@
+name: Update Current Works flight deck
+
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/current-works-flight-deck.yml'
+      - 'scripts/update_flight_deck.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: current-works-flight-deck
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Find newest public project
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_flight_deck.py
+      - name: Publish updated project name
+        run: |
+          git diff --quiet -- assets/current-works-flight-deck.svg && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/current-works-flight-deck.svg
+          git commit -m 'Update Current Works flight deck project'
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
