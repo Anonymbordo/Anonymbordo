@@ -88,6 +88,10 @@ These runs use a small exploratory set. The threshold result needs independent v
 
 ## Agentic AI research
 
+### [Paper to Experiment](https://github.com/Anonymbordo/paper-to-experiment)
+
+A research agent that turns a paper PDF and optional reference code into a source-linked experiment plan, runs a matched comparison, and produces metrics, an execution trace and a Colab notebook. The first demo compares mixup with standard training under a small CIFAR-10 protocol.
+
 I plan to use papers from Microsoft Research and other labs to choose claims I can reproduce and measure in small experiments.
 
 | Research track | Planned experiment |
