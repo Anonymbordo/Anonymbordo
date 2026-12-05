@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="458" viewBox="0 0 960 458" role="img" aria-labelledby="title description">
+  <title id="title">AI research areas and project flight deck</title>
+  <desc id="description">Animated Bayraktar-inspired aircraft arrive at three labeled parking spots for featured AI projects on an illustrated carrier deck.</desc>
+  <defs>
+    <linearGradient id="panel" x2="100%" y2="100%">
+      <stop stop-color="#0a1021"/><stop offset="1" stop-color="#152446"/>
+    </linearGradient>
+    <linearGradient id="deck" x2="100%" y2="100%">
+      <stop stop-color="#202f49"/><stop offset="1" stop-color="#141f35"/>
+    </linearGradient>
+    <pattern id="water" width="36" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 6 Q9 2 18 6 T36 6" fill="none" stroke="#6c96bb" stroke-opacity=".14"/>
+    </pattern>
+    <g id="uav-profile">
+      <path d="M24 0Q22 -3 16 -3H8L3 -23H-1L-2 -3H-12L-17 -10H-20L-17 -2H-23V2H-17L-20 10H-17L-12 3H-2L-1 23H3L8 3H16Q22 3 24 0Z" fill="currentColor"/>
+      <path d="M-7 0H17" fill="none" stroke="#172940" stroke-opacity=".62" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <style>
+    .aircraft { animation: arrive 19s ease-in-out infinite; animation-delay: var(--arrival-delay); }
+    @keyframes arrive {
+      0% { transform: translate(-102px, -51px) rotate(0deg) scale(.68); opacity: 0; }
+      8% { opacity: 1; }
+      17% { transform: translate(-64px, -51px) rotate(25deg) scale(.8); }
+      29%, 93% { transform: translate(0, 0); opacity: 1; }
+      100% { transform: translate(0, 0); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .aircraft { animation: none; }
+    }
+  </style>
+  <rect x="1" y="1" width="958" height="456" rx="22" fill="url(#panel)" stroke="#304169"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="41" y="39" fill="#f3f6ff" font-size="23" font-weight="700">AI research areas</text>
+    <path d="M41 51H919M41 201H919" stroke="#304169"/>
+    <rect x="57" y="64" width="198" height="32" rx="8" fill="#152340" stroke="#34476c"/><circle cx="73" cy="80" r="3" fill="#72f4cf"/><text x="85" y="85" fill="#e1eaff" font-size="13" font-weight="600" letter-spacing=".8">MATHEMATICS</text>
+    <rect x="273" y="64" width="198" height="32" rx="8" fill="#152340" stroke="#34476c"/><circle cx="289" cy="80" r="3" fill="#72f4cf"/><text x="301" y="85" fill="#e1eaff" font-size="13" font-weight="600" letter-spacing=".8">ML</text>
+    <rect x="489" y="64" width="198" height="32" rx="8" fill="#152340" stroke="#34476c"/><circle cx="505" cy="80" r="3" fill="#72f4cf"/><text x="517" y="85" fill="#e1eaff" font-size="13" font-weight="600" letter-spacing=".8">NEURAL NETS</text>
+    <rect x="705" y="64" width="198" height="32" rx="8" fill="#152340" stroke="#34476c"/><circle cx="721" cy="80" r="3" fill="#72f4cf"/><text x="733" y="85" fill="#e1eaff" font-size="13" font-weight="600" letter-spacing=".8">DEEP LEARNING</text>
+    <rect x="57" y="108" width="198" height="32" rx="8" fill="#152340" stroke="#34476c"/><circle cx="73" cy="124" r="3" fill="#91caff"/><text x="85" y="129" fill="#e1eaff" font-size="13" font-weight="600" letter-spacing=".8">VISION</text>
+    <rect x="273" y="108" width="198" height="32" rx="8" fill="#152340" stroke="#34476c"/><circle cx="289" cy="124" r="3" fill="#91caff"/><text x="301" y="129" fill="#e1eaff" font-size="13" font-weight="600" letter-spacing=".8">MEDICAL IMAGING</text>
+    <rect x="489" y="108" width="198" height="32" rx="8" fill="#152340" stroke="#34476c"/><circle cx="505" cy="124" r="3" fill="#91caff"/><text x="517" y="129" fill="#e1eaff" font-size="13" font-weight="600" letter-spacing=".8">NLP</text>
+    <rect x="705" y="108" width="198" height="32" rx="8" fill="#152340" stroke="#34476c"/><circle cx="721" cy="124" r="3" fill="#91caff"/><text x="733" y="129" fill="#e1eaff" font-size="13" font-weight="600" letter-spacing=".8">LLMs</text>
+    <rect x="165" y="152" width="198" height="32" rx="8" fill="#152340" stroke="#34476c"/><circle cx="181" cy="168" r="3" fill="#baa5ff"/><text x="193" y="173" fill="#e1eaff" font-size="13" font-weight="600" letter-spacing=".8">GENERATIVE AI</text>
+    <rect x="381" y="152" width="198" height="32" rx="8" fill="#152340" stroke="#34476c"/><circle cx="397" cy="168" r="3" fill="#baa5ff"/><text x="409" y="173" fill="#e1eaff" font-size="13" font-weight="600" letter-spacing=".8">RL</text>
+    <rect x="597" y="152" width="198" height="32" rx="8" fill="#152340" stroke="#34476c"/><circle cx="613" cy="168" r="3" fill="#baa5ff"/><text x="625" y="173" fill="#e1eaff" font-size="13" font-weight="600" letter-spacing=".8">AGENTIC AI</text>
+  </g>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="41" y="228" fill="#e2ecff" font-size="17" font-weight="700">Project flight deck</text>
+    <text x="919" y="228" text-anchor="end" fill="#bdcbe5" font-size="11" letter-spacing="1.3">FEATURED PROJECTS</text>
+    <rect x="40" y="241" width="880" height="195" rx="13" fill="#0d2035" stroke="#354d70"/>
+    <rect x="41" y="242" width="878" height="193" rx="12" fill="url(#water)"/>
+    <path d="M78 417V268L99 251H804L905 269V404L876 425H96Z" fill="url(#deck)" stroke="#607ba0" stroke-width="1.2"/>
+    <path d="M104 263H802L881 278H106" fill="none" stroke="#8099bd" stroke-opacity=".55"/>
+    <path d="M111 280H856" stroke="#c6d4e9" stroke-opacity=".76" stroke-width="2" stroke-dasharray="25 15"/>
+    <path d="M105 277V289M110 277V289M115 277V289M850 277V289M855 277V289M860 277V289" stroke="#aec1dd" stroke-opacity=".7"/>
+    <path d="M86 307H116V373H86Z M91 320H109V348H91Z" fill="#344969" stroke="#637b9e"/>
+    <path d="M99 311V302M94 308H105" stroke="#9cb1d1" stroke-linecap="round"/>
+    
+    <g transform="translate(238 348)" style="color:#72f4cf;--arrival-delay:0s">
+      <path d="M-99 -51H-64L-20 -10" fill="none" stroke="currentColor" stroke-opacity=".33" stroke-dasharray="3 6"/>
+      <circle r="30" fill="#172940" stroke="currentColor" stroke-opacity=".50"/>
+      <circle r="36" fill="none" stroke="#567297" stroke-opacity=".42" stroke-dasharray="2 5"/>
+      <path d="M-40 0h7m66 0h7" stroke="currentColor" stroke-width="2" stroke-opacity=".7"/>
+      <g class="aircraft"><use href="#uav-profile"/></g>
+      <text y="62" text-anchor="middle" fill="#e0eaff" font-size="13" font-weight="650" letter-spacing="1.05">TASK ASSIGNMENT</text>
+    </g>
+    <g transform="translate(480 348)" style="color:#91caff;--arrival-delay:-14s">
+      <path d="M-99 -51H-64L-20 -10" fill="none" stroke="currentColor" stroke-opacity=".33" stroke-dasharray="3 6"/>
+      <circle r="30" fill="#172940" stroke="currentColor" stroke-opacity=".50"/>
+      <circle r="36" fill="none" stroke="#567297" stroke-opacity=".42" stroke-dasharray="2 5"/>
+      <path d="M-40 0h7m66 0h7" stroke="currentColor" stroke-width="2" stroke-opacity=".7"/>
+      <g class="aircraft"><use href="#uav-profile"/></g>
+      <text y="62" text-anchor="middle" fill="#e0eaff" font-size="13" font-weight="650" letter-spacing="1.05">FOOTBALL ANALYTICS</text>
+    </g>
+    <g transform="translate(722 348)" style="color:#baa5ff;--arrival-delay:-10s">
+      <path d="M-99 -51H-64L-20 -10" fill="none" stroke="currentColor" stroke-opacity=".33" stroke-dasharray="3 6"/>
+      <circle r="30" fill="#172940" stroke="currentColor" stroke-opacity=".50"/>
+      <circle r="36" fill="none" stroke="#567297" stroke-opacity=".42" stroke-dasharray="2 5"/>
+      <path d="M-40 0h7m66 0h7" stroke="currentColor" stroke-width="2" stroke-opacity=".7"/>
+      <g class="aircraft"><use href="#uav-profile"/></g>
+      <text y="62" text-anchor="middle" fill="#e0eaff" font-size="13" font-weight="650" letter-spacing="1.05">LLM TRUTHFULNESS</text>
+    </g>
+  </g>
+</svg>
