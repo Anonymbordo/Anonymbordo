@@ -54,7 +54,7 @@
         <rect x="35" y="318" width="421" height="76" rx="12" fill="#0d172c" stroke="#4d698e"/>
         <circle cx="57" cy="343" r="4" fill="#72f4cf"/>
         <text x="70" y="347" fill="#9eb8dc" font-size="12" font-weight="700" letter-spacing="1.4">LATEST PUBLIC PROJECT</text>
-        <text x="53" y="375" fill="#eaf1ff" font-size="21" font-weight="650"><!-- project-name -->paper-to-experiment<!-- /project-name --></text>
+        <text x="53" y="375" fill="#eaf1ff" font-size="21" font-weight="650"><!-- project-name -->maritime-ai-platform<!-- /project-name --></text>
       </g>
     </g>
   </g>
